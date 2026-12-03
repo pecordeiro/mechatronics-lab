@@ -1,2 +1,35 @@
-# mechatronics-lab
-Mechatronics projects: embedded firmware, robotics, utomation and predictive monitoring.
+# Mechatronics Lab
+
+Hands-on mechatronics work in one place: embedded firmware, robotics, industrial automation and predictive monitoring.
+
+I am a Mechatronics Technician (SENAI) and a Mechatronics Engineering student (FIAP), focused on turning mechanical, electronic and software pieces into working machines.
+
+## What is here
+
+| Area | What you will find | Status |
+| --- | --- | --- |
+| [Predictive monitoring with ESP32](projects/predictive-monitoring-esp32) | Machine health monitoring with sensors, MQTT and dashboards (capstone project) | Completed |
+| Firmware | Arduino and ESP32 code in C/C++ | Coming soon |
+| Robotics | Motion control, manipulator arms and mobile platforms | Coming soon |
+| CAD | Mechanical designs in Inventor and AutoCAD | Coming soon |
+
+## Skills
+
+- **Embedded:** C/C++, Arduino, ESP32, MQTT
+- **Automation:** PLCs, SCADA
+- **Design:** Autodesk Inventor, AutoCAD
+- **Software:** Python, SQL
+
+## Repository layout
+
+```
+mechatronics-lab/
+├── projects/    one folder per project, each with its own README
+├── firmware/    reusable embedded code
+├── robotics/    control and motion scripts
+└── cad/         drawings and models
+```
+
+## Contact
+
+Open to junior mechatronics, robotics and automation roles. Find me on GitHub: [@pecordeiro](https://github.com/pecordeiro).
